@@ -21,3 +21,6 @@ Import this repository into Vercel and keep the detected **Next.js** framework p
 - Confirm project descriptions, links and experience details are accurate.
 - Add your own approved project images and social profile URLs.
 - This recreation uses original CSS-built visual artwork and replacement copy; it does not copy proprietary source code or assets from the reference site.
+
+
+Latest build fix: JSX text apostrophes are escaped for the production lint check.
