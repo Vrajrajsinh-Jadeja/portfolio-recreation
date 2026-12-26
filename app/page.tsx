@@ -111,7 +111,7 @@ export default function Home() {
       <section className="content-section about-section" id="about">
         <div className="section-index" data-reveal><span>[ 01 / 06 ] · ABOUT</span><span>THE PERSON BEHIND THE WORK</span></div>
         <h2 className="display-heading" data-reveal>FROM CODE TO <span className="outline-type">EXPERIENCE</span></h2>
-        <p className="about-lead" data-reveal>I'm a WordPress developer who enjoys turning ideas into clear, useful and considered digital experiences. I work across website development, interface details and e-commerce journeys.</p>
+        <p className="about-lead" data-reveal>I&apos;m a WordPress developer who enjoys turning ideas into clear, useful and considered digital experiences. I work across website development, interface details and e-commerce journeys.</p>
         <button className="read-more" onClick={()=>setShowAbout(!showAbout)}><Plus size={16}/>{showAbout?"SHOW LESS":"READ MORE"}</button>
         <AnimatePresence>{showAbout && <motion.p className="about-extra" initial={{height:0,opacity:0}} animate={{height:"auto",opacity:1}} exit={{height:0,opacity:0}}>My approach combines practical development with an eye for visual consistency. I care about responsive behaviour, maintainable implementation, page speed and the small details that make a site feel complete.</motion.p>}</AnimatePresence>
         <div className="profile-panel" data-reveal><div className="panel-corner tl"/> <div className="panel-title">PROFILE / 001</div>
@@ -177,8 +177,8 @@ export default function Home() {
       </section>
 
       <section className="contact-section" id="contact">
-        <div className="section-index"><span>[ CONTACT ] · OPEN FOR CONVERSATION</span><span>LET'S BUILD SOMETHING USEFUL</span></div>
-        <h2>HAVE A PROJECT?<br/><span className="outline-type">LET'S TALK.</span></h2>
+        <div className="section-index"><span>[ CONTACT ] · OPEN FOR CONVERSATION</span><span>LET&apos;S BUILD SOMETHING USEFUL</span></div>
+        <h2>HAVE A PROJECT?<br/><span className="outline-type">LET&apos;S TALK.</span></h2>
         <p className="contact-intro">Have an idea, a website to build or a challenge to solve? Start a conversation.</p>
         <div className="contact-links"><a href="https://github.com/Vrajrajsinh-Jadeja" target="_blank" rel="noreferrer"><Github size={16}/> GITHUB <ArrowUpRight size={13}/></a><button onClick={copyProfile}>{copied?<Check size={16}/>:<Copy size={16}/>} {copied?"PROFILE LINK COPIED":"COPY GITHUB LINK"}</button></div>
         <div className="assistant-shell">
